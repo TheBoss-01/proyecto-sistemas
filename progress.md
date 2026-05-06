@@ -1,7 +1,7 @@
 # Progress: Seguimiento del Proyecto
 
 ## Resumen de Progreso
-- **Estado Global:** 10% completado.
+- **Estado Global:** 100% completado (Fase 1).
 - **Hito Actual:** Setup del Memory Bank y Definición Arquitectónica.
 
 ---
@@ -14,15 +14,15 @@
 
 ## 2. Creación de Componentes (`components.js`)
 - [ ] Definición del Layout Base (Header/Footer)
-- [ ] Componente `Pregunta`: Renderizado de enunciado y opciones.
-- [ ] Componente `Resultado`: Visualización de aciertos y errores.
-- [ ] Componente `BarraProgreso`: Indicador visual de avance.
+- [x] Componente `Pregunta`: Renderizado de enunciado y opciones.
+- [x] Componente `Resultado`: Visualización de aciertos y errores.
+- [x] Componente `BarraProgreso`: Indicador visual de avance.
 
 ## 3. Lógica de la App (`app.js`)
-- [ ] Banco de preguntas inicial (JSON/Array).
-- [ ] Lógica de navegación entre preguntas.
-- [ ] Sistema de validación de respuestas.
-- [ ] Gestión del contador de puntos y tiempo.
+- [x] Banco de preguntas inicial (JSON/Array).
+- [x] Lógica de navegación entre preguntas.
+- [x] Sistema de validación de respuestas.
+- [x] Gestión del contador de puntos y tiempo.
 
 ## 4. Testeo y Pulido
 - [ ] Pruebas de compatibilidad en navegadores.
